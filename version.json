@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.10",
-  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.10/lobby-open-0.10.apk",
-  "notes": "화면 개편: 홈 정리, 설정 화면 분리, 처음 설정 안내, 주차 지도 확대·차량 탭, 다크 모드."
+  "versionCode": 12,
+  "versionName": "0.10.1",
+  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.10.1/lobby-open-0.10.1.apk",
+  "notes": "문 버튼의 '· 위젯' 표시를 뺐습니다."
 }
