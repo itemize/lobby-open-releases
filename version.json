@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.14.3",
-  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.14.3/lobby-open-0.14.3.apk",
-  "notes": "보안 보완: 진단 기록에서 개인 값을 가리고, 위젯·업데이트·로그아웃 처리를 강화했습니다."
+  "versionCode": 24,
+  "versionName": "0.14.4",
+  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.14.4/lobby-open-0.14.4.apk",
+  "notes": "주차 위치 등록의 진단 기록을 보강했습니다. 동작은 그대로입니다."
 }
