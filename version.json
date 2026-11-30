@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.14.1",
-  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.14.1/lobby-open-0.14.1.apk",
-  "notes": "새 단지 서버 대응, 주차 위치 등록(직접·차량 블루투스 자동), 새 로고."
+  "versionCode": 22,
+  "versionName": "0.14.2",
+  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.14.2/lobby-open-0.14.2.apk",
+  "notes": "이전 서버 사용 중에도 주차 위치 등록이 됩니다."
 }
