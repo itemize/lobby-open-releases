@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.14.4",
-  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.14.4/lobby-open-0.14.4.apk",
-  "notes": "주차 위치 등록의 진단 기록을 보강했습니다. 동작은 그대로입니다."
+  "versionCode": 25,
+  "versionName": "0.15",
+  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.15/lobby-open-0.15.apk",
+  "notes": "문 버튼을 길게 눌러 문마다 자동 열림 거리를 조정할 수 있습니다."
 }
