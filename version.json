@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.15.2",
-  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.15.2/lobby-open-0.15.2.apk",
-  "notes": "단지 밖에서 차량 블루투스가 끊기면 주차 자동 등록 스캔을 하지 않습니다."
+  "versionCode": 28,
+  "versionName": "0.15.3",
+  "url": "https://github.com/itemize/lobby-open-releases/releases/download/v0.15.3/lobby-open-0.15.3.apk",
+  "notes": "주차 자동 등록이 더 정확해졌습니다. 직접 등록한 자리를 덮어쓰지 않고, 반영되지 않으면 알려 줍니다."
 }
